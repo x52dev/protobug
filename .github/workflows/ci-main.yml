@@ -38,7 +38,7 @@ jobs:
           toolchain: ${{ matrix.version.version }}
 
       - name: Install just, nextest
-        uses: taiki-e/install-action@v2.90.3
+        uses: taiki-e/install-action@v2.90.8
         with:
           tool: just,nextest
 
@@ -46,7 +46,7 @@ jobs:
         run: just test
 
       - name: Install cargo-ci-cache-clean
-        uses: taiki-e/install-action@v2.90.3
+        uses: taiki-e/install-action@v2.90.8
         with:
           tool: cargo-ci-cache-clean
 
