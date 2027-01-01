@@ -31,7 +31,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Rust
-        uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
+        uses: actions-rust-lang/setup-rust-toolchain@v2.0.2
 
       - name: Install just, nextest
         uses: taiki-e/install-action@v2.90.8
